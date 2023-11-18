@@ -51,6 +51,15 @@ The Backgrounds class offers a few [Backgrounds][Backgrounds] you can choose fro
 - [getDefaultBackground((int width, int height))][getDefaultBackground]: The default transparant black background.
 - [getDirtBackground(int width, int height)][getDirtBackground]: The default dirt background.
 
+# Pause Screen
+
+To make your screen pauze the game on single player, use:
+```java
+@Override
+public void startScreen() {
+    setPauseScreen(true);
+}
+```
 
 [AbstractScreen]: https://github.com/DAQEM/UILib/blob/1.20.1/common/src/main/java/com/daqem/uilib/client/gui/AbstractScreen.java
 [Backgrounds]: https://github.com/DAQEM/UILib/blob/1.20.1/common/src/main/java/com/daqem/uilib/client/gui/background/Backgrounds.java
