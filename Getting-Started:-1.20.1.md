@@ -48,8 +48,8 @@ public void startScreen() {
 
 The Backgrounds class offers a few [Backgrounds][Backgrounds] you can choose from:
 
-[getDefaultBackground((int width, int height))][getDefaultBackground]: The default background used in all Minecraft's in-game screens (A slightly transparent black background)
-[getDirtBackground(int width, int height)][getDirtBackground]: The default dirt background.
+- [getDefaultBackground((int width, int height))][getDefaultBackground]: The default transparant black background.
+- [getDirtBackground(int width, int height)][getDirtBackground]: The default dirt background.
 
 
 [AbstractScreen]: https://github.com/DAQEM/UILib/blob/1.20.1/common/src/main/java/com/daqem/uilib/client/gui/AbstractScreen.java
